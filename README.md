@@ -8,6 +8,10 @@ are deployed as managed local copies. Bolt does not deploy individual file symbo
 Windows reports their length as zero during directory enumeration, which breaks loaders that use
 that metadata for parsing or streaming. Originals remain recoverable from the backup folder.
 
+## Showcase
+
+![Bolt Mod Manager with two mods enabled for Tomb Raider I-III Remastered](docs/media/showcase-main.webp)
+
 ## How it works
 
 ```
